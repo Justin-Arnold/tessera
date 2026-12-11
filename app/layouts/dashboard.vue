@@ -7,8 +7,8 @@ const items: NavigationMenuItem[][] = [[{
     badge: '4'
 }, {
     label: 'Projects',
-    icon: 'i-lucide-house',
-    active: true
+    icon: 'i-lucide-notebook-tabs',
+    to: '/projects'
 },  {
     label: 'Contacts',
     icon: 'i-lucide-users'

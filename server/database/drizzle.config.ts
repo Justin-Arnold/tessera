@@ -7,4 +7,8 @@ export default defineConfig({
     dbCredentials: {
         url: './.data/tessera.sqlite',
     },
+
+    seeds: {
+        path: './server/db/seed.ts'
+    }
 })
